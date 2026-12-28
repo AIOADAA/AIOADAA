@@ -20,6 +20,7 @@ B.S. in **Information Security (`정보보안전공`)**, IT Convergence College,
 | **[agent-audit-kit](https://github.com/AIOADAA/agent-audit-kit)** | Unified CLI combining static scanning & runtime checks | OWASP ASI01–ASI10 containment (`178` tests) |
 | **[mcp-redteam-bench](https://github.com/AIOADAA/mcp-redteam-bench)** | Reproducible red-team benchmark suite for MCP defenses | Holdout evaluation pairs & scoring scripts |
 | **[mcp-soc-detection-rules](https://github.com/AIOADAA/mcp-soc-detection-rules)** | SOC Detection Engineering (YARA & Sigma) for AI/MCP threats & CVEs | 7 rules (3 YARA + 4 Sigma) + `CVE-2025-6514` & `CVE-2025-49596` analyses |
+| **[fastapi-devsecops-gate-demo](https://github.com/AIOADAA/fastapi-devsecops-gate-demo)** | DevSecOps CI/CD Security Gate (FastAPI + Docker + AST SAST + SBOM) | `8/8` tests, `FAIL -> PATCH -> PASS` proof, GitHub Actions CI |
 | **[genrank-audit-lens](https://github.com/AIOADAA/genrank-audit-lens)** | Korean AI model divergence & citation HHI audit web app | GenRank API v2 editorial dashboard (`v5.2`) |
 
 ## Quickstart
