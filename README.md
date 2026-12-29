@@ -13,7 +13,7 @@ B.S. in **Information Security (`정보보안전공`)**, IT Convergence College,
 
 | Repository | Purpose | Key Measured Result |
 | :--- | :--- | :--- |
-| **[claude-code-mcp-shield](https://github.com/AIOADAA/claude-code-mcp-shield)** | Zero-dependency `PreToolUse`/`PostToolUse` security hook & MCP config auditor for Claude Code (`v1.0.0`) | 5 guard layers, official `hookSpecificOutput`, `61/61` tests, Win+Ubuntu CI · [Simulator](https://aioadaa.github.io/claude-shield/) |
+| **[claude-code-mcp-shield](https://github.com/AIOADAA/claude-code-mcp-shield)** | Zero-dependency `PreToolUse`/`PostToolUse` security hook & MCP auditor for Claude Code, VS Code & Cursor (`v1.1.0`) | SARIF 2.1.0, `--fail-on`, `--policy`, `97/97` tests, Win+Ubuntu CI · [Simulator](https://aioadaa.github.io/claude-shield/) |
 | **[skill-audit-guard](https://github.com/AIOADAA/skill-audit-guard)** | Zero-dependency static supply-chain auditor for `SKILL.md` / MCP bundles | Clean-room AST `{C,S,U}` taint, SARIF 2.1.0, `405+15` tests |
 | **[mcp-runtime-guard](https://github.com/AIOADAA/mcp-runtime-guard)** | Runtime security proxy for MCP stdio JSON-RPC & HTTP/1.1/SSE | `287` passed + `112` subtests; `55/55` deny, `0/30` false blocks (85-case bench) |
 | **[agent-security-study-2027](https://github.com/AIOADAA/agent-security-study-2027)** | Static-only empirical snapshot with pinned SHAs | 8 flagship repos (`884,082` stars · `1,340` units · `4,308` files), v4.3→v4.4 ablation |
